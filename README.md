@@ -9,7 +9,7 @@
 ---
 
 ### 📄 Download My Resume  
-<a href="https://drive.google.com/file/d/13T38SWM2HF2GoCuX2oSRL8LQ2ckiySpQ/view?usp=sharing" target="_blank">
+<a href="https://drive.google.com/file/d/1TXehUQryC9D9nO_f8PCiOm0FxKy5QA6c/view?usp=sharing" target="_blank">
   <img src="https://img.shields.io/badge/Resume-black?color=14171A&labelColor=212121&logo=resume&logoColor=ffffff"/>
 </a>
 
