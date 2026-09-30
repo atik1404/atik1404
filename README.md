@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Senior Software Engineer with around **5 years of experience** designing, building, and shipping production mobile applications. My core focus is **native Android with Kotlin and Jetpack Compose**, complemented by **cross-platform development in Flutter/Dart**.
+I'm a Senior Software Engineer with around **6 years of experience** designing, building, and shipping production mobile applications. My core focus is **native Android with Kotlin and Jetpack Compose**, complemented by **cross-platform development in Flutter/Dart**.
 
 I care about clean architecture, maintainable code, and measurable performance. I've owned features end to end — from architecture and implementation to release on the Play Store and App Store — including on a **high-traffic transport platform serving 1M+ users** with large daily transaction volumes.
 
