@@ -27,7 +27,7 @@ I care about clean architecture, maintainable code, and measurable performance. 
 
 ## 🧭 Career Summary
 
-- **~5 years** of professional mobile development across native Android and Flutter.
+- **~6 years** of professional mobile development across native Android and Flutter.
 - Built and maintained production apps at scale — **1M+ users**, high daily transaction throughput.
 - Deep expertise in **Kotlin, Jetpack Compose, Clean Architecture, MVVM, and multi-module design**.
 - Cross-platform delivery in **Flutter** using BLoC, Riverpod, and GetX.
