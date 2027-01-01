@@ -6,7 +6,7 @@
 
 📍 Dhaka, Bangladesh &nbsp;•&nbsp; Building high-performance mobile apps used by millions
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-atikfolio.site-14171A?style=flat-square&logo=googlechrome&logoColor=white)](https://atikfaysal.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-atikfaysal.com-14171A?style=flat-square&logo=googlechrome&logoColor=white)](https://atikfaysal.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atik-faysal-368a6412b/)
 [![Email](https://img.shields.io/badge/Email-mdatikfaysal@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mdatikfaysal@gmail.com)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/mdatikfaysal)
