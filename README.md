@@ -110,7 +110,7 @@ I enjoy sharpening my fundamentals through competitive programming.
 
 ## 📫 Contact & Social
 
-- 🌐 **Portfolio:** [atikfolio.site](https://atikfolio.site)
+- 🌐 **Portfolio:** [atikfaysal.com](https://atikfaysal.com)
 - 💼 **LinkedIn:** [linkedin.com/in/atik-faysal](https://www.linkedin.com/in/atik-faysal-368a6412b/)
 - ✉️ **Email:** [mdatikfaysal@gmail.com](mailto:mdatikfaysal@gmail.com)
 - 💻 **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/mdatikfaysal)
